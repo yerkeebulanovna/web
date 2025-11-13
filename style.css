@@ -1,0 +1,139 @@
+:root {
+    --main-color: #3AB7BF;
+    --accent-color: #FF6F61;
+    --font-main: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: #F8FAFB;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5 {
+    font-weight: 600;
+}
+
+p {
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+
+.text-teal { color: var(--main-color) !important; }
+.bg-teal { background-color: var(--main-color) !important; }
+
+.btn-coral {
+    background-color: var(--accent-color);
+    border: none;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+.btn-coral:hover {
+    background-color: #ff5a4d;
+    transform: scale(1.05);
+}
+
+.btn-outline-coral {
+    border: 2px solid var(--accent-color);
+    color: var(--accent-color);
+    border-radius: 30px;
+    padding: 10px 25px;
+    transition: 0.3s;
+}
+.btn-outline-coral:hover {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+
+.navbar {
+    padding: 1rem 0;
+}
+.navbar-brand {
+    font-size: 1.5rem;
+    color: var(--main-color) !important;
+}
+.nav-link {
+    color: #555 !important;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+.nav-link:hover, .nav-link.active {
+    color: var(--accent-color) !important;
+}
+
+
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0,0,0,0.5)),
+                url('asel.webp') center/cover no-repeat;
+    height: 90vh;
+}
+.hero h1 {
+    font-size: 3rem;
+}
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+
+.carousel img {
+    width: 100%;
+    height: 450px;
+    object-fit: contain; 
+    background-color: #fff; 
+    position: relative;
+    border-radius: 10px;
+}
+
+
+
+footer {
+    background-color: var(--main-color);
+    color: white;
+}
+footer a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+footer a:hover {
+    color: #FFDFD3;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .carousel img {
+        height: 250px;
+    }
+}
+
+
+
+#faqAccordion .accordion-button:not(.collapsed) {
+    background-color: var(--main-color);
+    color: white;
+}
+
+.nav-link:focus {
+    outline: 2px solid var(--main-color);
+    outline-offset: 2px;
+}
